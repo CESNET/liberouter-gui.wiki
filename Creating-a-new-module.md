@@ -170,7 +170,8 @@ will serve this data. So let's code a frontend service to get to it.
 Once again, there will be some copypasting will little edits:
 ```
 import { Injectable } from '@angular/core';
-import { Http, Headers, RequestOptions, Response, URLSearchParams  } from '@angular/http';
+import { Http, Headers, RequestOptions, Response,
+URLSearchParams  } from '@angular/http';
 import { Observable } from 'rxjs/Observable';
 
 @Injectable()
