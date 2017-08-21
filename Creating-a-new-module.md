@@ -29,7 +29,7 @@ const routes: Routes = [{
         role: 10,
         name: 'Example',
         description: 'dsc',
-        icon: 'fa-internet-explorer', // Browse http://fontawesome.io/icons/ for icons
+        icon: 'fa-internet-explorer',
     },
     children: []
 }]
@@ -123,12 +123,12 @@ module_bp.add_url_rule('/protected', view_func = protected_hello, methods=['GET'
 ```
 
 Blueprint is an internal Flask stuff, all you have to do is to name it and give it some url prefix.
-Afterwards, you import everything from base.py, in other words you'll import references to all methods
+Afterwards, you import everything from `base.py`, in other words you'll import references to all methods
 that will be used as responses to requests.
 
 As a last step, you'll register all routes that should serve data to your requests. In our example, 
-first route is simply module which will trigger hello_world() from `base.py` and return it's output
-as result. Second route goes to module/protected and executes protected_hello() from base.py which,
+first route is simply module which will trigger `hello_world()` from `base.py` and return it's output
+as result. Second route goes to module/protected and executes `protected_hello()` from `base.py` which,
 as we'll see, is password protected. You can use any valid HTTP method for accessing any route, but
 at most times it is good idea to have a separate function for each method you'll need.
 
@@ -147,7 +147,7 @@ def protected_hello():
 Only interesting thing here is auth decorator. It allows you to restrict access to some routes to
 four levels: anyone (no decorator), logged users (even guests, decorator with empty arguments),
 regular users and administrator. If you want the latter two, import role from liberouterapi and
-pass role.Role.user or role.Role.admin as argument of required method.
+pass `role.Role.user` or `role.Role.admin` as argument of required method.
 
 Add following method at the end of the base.py:
 ```
@@ -157,7 +157,7 @@ def example_method():
     return json.dumps({'data': 'yeey, some data! '})
 ```
 
-And following method to \_\_init\_\_.py:
+And following method to `__init__.py`:
 ```
 module_bp.add_url_rule('/example', view_func = example_method, methods=['GET'])
 ```
@@ -191,9 +191,9 @@ export class ExampleService {
 }
 ```
 
-Save this as example.service.ts within www/src/app/modules/example.
+Save this as `www/src/app/modules/example/example.service.ts`.
 
-Now edit the example.component.ts so it looks like this:
+Now edit the `example.component.ts` so it looks like this:
 ```
 import { Component, OnInit } from '@angular/core';
 
@@ -237,7 +237,7 @@ Do not forget to register the service as the provider of Component! As you can s
 basically a method that sends HTTP request and based on the nature of the response, it uses callback
 to data processing method or if there was an error, it uses callback to error processing method.
 
-Finally, edit example.component.html so it can display our data:
+Finally, edit `example.component.html` so it can display our data:
 ```
 <div>
     <div *ngIf="data != null">
