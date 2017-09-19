@@ -1,3 +1,7 @@
+## Note
+
+The following guide is aimed to the current devel/master branches of the GUI. There will be replaced by move-modules branch. Go [there](https://github.com/CESNET/liberouter-gui/wiki/Creating-a-new-module-(move-modules-branch)) for the info about new module creation system.
+
 ## Introduction
 
 Creating new module is a pretty straightforward process. All you need is to create new folder
