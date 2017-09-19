@@ -1,3 +1,11 @@
+## Table of contents
+1. [Introduction](#introduction)
+2. [Base module structure](#base-module-structure)
+3. [Working minimum](#working-minimum-source-codes)
+    1. [Frontend - core module file](#frontend---core-module-file)
+    2. [Frontend - core component files](#frontend---core-component-files)
+    3. [Backend - core files](#backend---core-files)
+
 ## Introduction
 
 move-modules branch is intended to make module development easier and less decetralised. At this time it is still under heavy development, so expect (and report!) bugs.
