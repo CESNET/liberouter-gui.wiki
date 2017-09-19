@@ -53,6 +53,7 @@ const routes: Routes = [{
         SafePipe
     ]
 })
+export class ExampleModule {}
 ```
 
 Save this as `www/src/app/modules/example/example.module.ts`.
