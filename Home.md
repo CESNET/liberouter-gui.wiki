@@ -10,7 +10,7 @@ Before you start tinkering with the lgui, be sure to read and meet the [Dependen
 
 If you are a developer, you will be primarily interested in the guides about creating and configuring a module, as well as lgui specific API guides. If you only want to deploy lgui with some official modules plugged in, you only need to read the deployment guide.
 
-* Creating a module
+* [Creating a module](https://github.com/CESNET/liberouter-gui/wiki/Creating-a-new-module)
 * Configuring a module
 * Deploying whole system
 
