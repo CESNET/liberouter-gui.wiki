@@ -15,8 +15,8 @@ system. It will show you basics of setting up both frontend user part as well as
 that provides our system with data. Even though we will do all of our work within `modules/` directly,
 you should create a new git repository which you'll clone to the modules folder.
 
-This guide is not intended to give details on [module bootstrapping]() or [lgui deployment](). Also make
-sure you meet the [requiremens]() for the lgui, couple of those tools are used early in the development.
+This guide is not intended to give details on [module configuration](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) or [lgui deployment](). Also make
+sure you meet the [requiremens](https://github.com/CESNET/liberouter-gui/wiki/Dependencies) for the lgui, couple of those tools are used early in the development.
 
 # Generating Core Files
 
@@ -271,4 +271,4 @@ And as a last thing to do, we should edit the template html file to display the 
 
 # Summary
 
-With this, your module almost ready to be deployed! But there is still one more thing. You have to make it's configuration file. So go ahead and read [this guide]() on the subject.
+With this, your module almost ready to be deployed! But there is still one more thing. You have to make it's configuration file. So go ahead and read [this guide](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) on the subject.
