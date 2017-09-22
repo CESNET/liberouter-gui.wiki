@@ -15,6 +15,7 @@ If you are a developer, you will be primarily interested in the guides about cre
 * Deploying whole system
 
 ## API Documentation
+* Authorization and roles
 * Config files
 * Exceptions
 
