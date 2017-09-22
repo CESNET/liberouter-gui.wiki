@@ -43,7 +43,7 @@ The first thing we must do is to edit `example/.angular-cli.json`. Locate two li
 ```
 and change both values to `false`. This will force ng console to generate separate files for HTML
 templates and CSS(scss) styles. More on how `.angular-cli.json` and `package.json` can be used is
-detailed in [module configuration]() guide.
+detailed in [module configuration](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) guide.
 
 ## Frontend Core
 
