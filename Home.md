@@ -15,7 +15,7 @@ If you are a developer, you will be primarily interested in the guides about cre
 * [Deploying whole system](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI) **TOĎO**
 
 ## API Documentation
-* Authorization and roles
+* [Authorization and roles](https://github.com/CESNET/liberouter-gui/wiki/API---Authorization)
 * [Config files](https://github.com/CESNET/liberouter-gui/wiki/API---Config)
 * [Exceptions](https://github.com/CESNET/liberouter-gui/wiki/API---Exceptions)
 
