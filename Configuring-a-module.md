@@ -45,7 +45,7 @@ some specific dependencies, how you can add those? It's simple. Edit the file:
 ```json
 {
     "deps": {
-    }
+    },
     "module": {
         "file": "example.module.ts",
         "class": "ExampleModule",
