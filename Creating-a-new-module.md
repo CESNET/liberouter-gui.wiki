@@ -15,7 +15,7 @@ system. It will show you basics of setting up both frontend user part as well as
 that provides our system with data. Even though we will do all of our work within `modules/` directly,
 you should create a new git repository which you'll clone to the modules folder.
 
-This guide is not intended to give details on [module configuration](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) or [lgui deployment](). Also make
+This guide is not intended to give details on [module configuration](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) or [lgui deployment](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI). Also make
 sure you meet the [requiremens](https://github.com/CESNET/liberouter-gui/wiki/Dependencies) for the lgui, couple of those tools are used early in the development.
 
 # Generating Core Files
@@ -52,7 +52,7 @@ your normal Angular app, but in lgui, things are a little bit more complicated. 
 called `example` once again. All frontend related source codes will be placed **inside** of that folder.
 
 Lgui has two major dependencies important for you. Bootstrap4 and ng-bootstrap. Lgui also
-creates links and buttons to your modules (once it is [registered]()). You only need to provide it
+creates links and buttons to your modules (once it is [registered](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI)). You only need to provide it
 with some basic module description and everything will be fine. All of this is done with a `module.ts`
 file, which should look like this:
 ```ts
