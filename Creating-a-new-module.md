@@ -158,7 +158,7 @@ def protected_data():
 ```
 
 As you can see, these methods don't do much. They only send back a json response with a single exception. `unprotected_data()` returns data always whereas `protected_data()` will return data only
-when http requrest contains login credentials. These credentials can be of anybody - guest, user or admin. More on roles and authorizations can be found [here]().
+when http requrest contains login credentials. These credentials can be of anybody - guest, user or admin. More on roles and authorizations can be found [here](https://github.com/CESNET/liberouter-gui/wiki/API---Authorization).
 
 This is all for backend that is required by this guide. As a last step we have to somehow send the http request from frontend to backend and wait for the response. Now ho we'll do this?
 
