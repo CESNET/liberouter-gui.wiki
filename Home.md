@@ -12,7 +12,7 @@ If you are a developer, you will be primarily interested in the guides about cre
 
 * [Creating a module](https://github.com/CESNET/liberouter-gui/wiki/Creating-a-new-module)
 * [Configuring a module](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module)
-* [Deploying whole system](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI) **TOĎO**
+* [Deploying whole system](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI)
 
 ## API Documentation
 * [Authorization and roles](https://github.com/CESNET/liberouter-gui/wiki/API---Authorization)
