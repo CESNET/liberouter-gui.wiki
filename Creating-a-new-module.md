@@ -20,7 +20,7 @@ sure you meet the [requiremens](https://github.com/CESNET/liberouter-gui/wiki/De
 
 # Generating Core Files
 
-## Angular Code
+## Angular Core
 
 Whole lgui system uses Angular for frontend part and Python with Flask for the backend part. To ease 
 the development as much as possible, we'll generate a couple of extra files that are needed to use 
