@@ -5,7 +5,7 @@
 3. [Installing internal dependencies](#installing-internal-dependencies)
     1. [Frontend dependencies](#frontend-dependencies)
     2. [Backend dependencies](#backend-dependencies)
-4. [Deploying system itself](#deploying-system-ifself)
+4. [Deploying system itself](#deploying-system-itself)
     1. [Development version](#development-version)
     2. [Production version](#production-version)
 
