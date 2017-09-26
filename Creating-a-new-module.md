@@ -164,7 +164,7 @@ This is all for backend that is required by this guide. As a last step we have t
 
 ## Services 101
 
-Javascript users are probably familiar with AJAX requests. Services in Angular2 are moreless an updated version of that concept. Plus, with lgui in play, all the user related stuff is done in the background, disconnected from you so you don't have to worry about such things.
+Javascript users are probably familiar with AJAX requests. Services in Angular2 are more or less an updated version of that concept. Plus, with lgui in play, all the user related stuff is done in the background, disconnected from you so you don't have to worry about such things.
 
 Return to `src/app/example` and create new file `example.service.ts` and put following code in:
 ```ts
