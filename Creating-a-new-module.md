@@ -2,7 +2,7 @@
 
 1. [Introduction](#introduction)
 2. [Generating Core Files](#generating-core-files)
-    1. [Angular2 Core](#angular2-core)
+    1. [Angular Core](#angular-core)
     2. [Frontend Core](#frontend-core)
     3. [Backend Core](#backend-core)
     4. [Services 101](#services-101)
