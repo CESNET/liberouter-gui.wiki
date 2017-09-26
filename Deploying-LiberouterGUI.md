@@ -114,6 +114,7 @@ You need to install `mod_wsgi` for your web server to be able to make rest of th
 you are using Python3.4 and CentOS7, which does not have correct version available for the apache, do the following:
 ```sh
 yum install httpd-devel gcc
+pip3 install mod_wsgi
 mod_wsgi-express module-config >/etc/httpd/conf.modules.d/00-wsgi.conf
 systemctl restart httpd
 ```
