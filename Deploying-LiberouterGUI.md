@@ -119,7 +119,7 @@ mod_wsgi-express module-config >/etc/httpd/conf.modules.d/00-wsgi.conf
 systemctl restart httpd
 ```
 
-With the proper wsgi module installed, you need to configure `/etc/httpd/conf/httpd.conf`. In README in `backend/` you can fing configuration for secure connections, following configuration is
+With the proper wsgi module installed, you need to configure `/etc/httpd/conf/httpd.conf`. In README in `backend/` you can find configuration for secure connections, following configuration is
 simplified for local use:
 ```xml
 ErrorLog '/tmp/log.txt'
