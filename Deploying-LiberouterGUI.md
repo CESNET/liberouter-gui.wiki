@@ -15,14 +15,14 @@ There are two ways how to run lgui:
 1. Development version - Frontend reloads every time you edit and save a file. Backend runs a program. Loading times are a bit longer, but there's basically none extra configuration needed to start the system.
 2. Production version - Frontend has to be compiled into `index.html` and minified `.js` files. Backend is executed via wsgi. Loading times for the end user are shorter, but there's quite a lot of steps to start the system.
 
-This guide details both approaches but the first step is bootstrapping modules you want to have in lgui.
+This guide details both approaches, but the first step is bootstrapping modules you want to have in lgui.
 This process is the same for both approaches.
 
 # Installing Modules
 
 Once you have decided on what mixture of your own modules and "official" modules for lgui you want to
 run, you can clone them into the `modules/` folder. Modules developed by CESNET organization are
-guaranteed to work that way, for the third party modules please double check the presence of `config.json`
+guaranteed to work that way, for the third party modules please double-check the presence of `config.json`
 with module's root.
 
 > **NOTE:** By 'guaranteed to work' we mean that module does not require any additional steps before
@@ -31,7 +31,7 @@ with module's root.
 > installation independent.
 
 With the modules in place, you can run the `bootstrap.py` located in the root of lgui project. If it
-finishes without any message, huzzah! If it report any errors, try to resolve them and run it again.
+finishes without any message, huzzah! If it reports any errors, try to resolve them and run it again.
 
 > And what bootstrapping does? It symlinks backend/frontend codes of each module to proper folders
 > within lgui project, merges all dependencies into `package.json`, `.angular-cli.json` and `requirements.txt`
@@ -52,7 +52,7 @@ npm install
 
 ## Backend Dependencies
 
-Go to `backend/`. At this point, you can setup virtual environment for python packages you're going
+Go to `backend/`. At this point, you can set up virtual environment for python packages you're going
 to install. If you don't want to, just skip the following step:
 ```sh
 virtualenv venv
@@ -71,7 +71,7 @@ If you're using virtualenv run `deactivate` to exit it now.
 ## Development Version
 
 Follow this guide if you're creating a new module, otherwise use the production deployment. For the next
-steps, `screen` utility may come in handy as you're be running two (three) separate processes and want
+steps, `screen` utility may come in handy as you will be running two (three) separate processes and want
 to see their outputs.
 
 First off, start whatever database daemon you fancy and lgui is supporting. As you might now need
@@ -110,7 +110,7 @@ Python backend will be executed via persistent wsgi.
 
 ### Backend
 
-You need to install `mod_wsgi` for your web server to be able to make rest of this guide work. In case
+You need to install `mod_wsgi` for your web server to be able to make rest of this guide to work. In case
 you are using Python3.4 and CentOS7, which does not have correct version available for the apache, do the following:
 ```sh
 yum install httpd-devel gcc
@@ -154,7 +154,7 @@ For the sake of the guide, we'll be serving frontend from `/var/www/html/lgui`. 
 ng build --prod --bh="/lgui/" --aot=false
 ```
 
-After a succeful compilation, the should be now directory `frontend/dist`. Copy all of its contents to `/var/www/html/lgui`. Please note that `--bh` parameter determines path to root of the gui from root of the we server. Apache has its root at `/var/www/html` and thus path to root og ui is `/lgui/`. Do not omit the final slash!
+After a succeful compilation, there should be now directory `frontend/dist`. Copy all of its contents to `/var/www/html/lgui`. Please note that `--bh` parameter determines path to root of the gui from root of the web server. Apache has its root at `/var/www/html` and thus path to root og ui is `/lgui/`. Do not omit the final slash!
 
 Make sure that within `lgui/assets` there is a `config.json`. Restart httpd and at this point your web browser should
  be able to load and display login screen of gui at `http://localhost/lgui/`.
