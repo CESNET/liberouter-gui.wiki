@@ -1,6 +1,6 @@
 # Introduction
 
-It is certainly not clever to allow anybody request data on the server. Fortunately you can take advantage of lgui embedded login system and `Auth` decorators. But before we get to that, a few words about roles.
+It is certainly not clever to allow anybody request data on the server. Fortunately, you can take advantage of lgui embedded login system and `Auth` decorators. But before we get to that, a few words about roles.
 
 # Roles
 
@@ -12,7 +12,7 @@ Lgui recognizes four levels of access:
 
 # Api Support
 
-You might have noticed a word or two about `Auth` decorator. Simply put, if you `from liberouterapi import auth` the you can decorate your view methods for Flask routes with the following:
+You might have noticed a word or two about `Auth` decorator. Simply put, if you `from liberouterapi import auth`, then you can decorate your view methods for Flask routes with the following:
 ```py
 @auth.required()
 def myFoo():
