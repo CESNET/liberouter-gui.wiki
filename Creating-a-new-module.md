@@ -131,7 +131,7 @@ from liberouterapi import app
 from ..module import Module
 
 # Register a blueprint
-module_bp = Module('example', __name__, url_prefix = '/example')
+module_bp = Module('example', __name__, url_prefix = '/example', no_version=True)
 
 from .base import *
 
@@ -201,7 +201,7 @@ does nothing on itself. It has to imported into a component and used there. Open
 ```ts
 import { Component, OnInit } from '@angular/core';
 
-import { ExampleService } from 'example.service'; // <-- First edit
+import { ExampleService } from './example.service'; // <-- First edit
 
 @Component({
     selector: 'app-example',
