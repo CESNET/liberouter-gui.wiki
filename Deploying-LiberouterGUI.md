@@ -5,7 +5,7 @@
 3. [Installing internal dependencies](#installing-internal-dependencies)
     1. [Frontend dependencies](#frontend-dependencies)
     2. [Backend dependencies](#backend-dependencies)
-4. [Deploying system itself](#deploying-system-ifself)
+4. [Deploying system itself](#deploying-the-system-ifself)
     1. [Development version](#development-version)
     2. [Production version](#production-version)
 
@@ -18,7 +18,7 @@ There are two ways how to run lgui:
 This guide details both approaches but the first step is bootstrapping modules you want to have in lgui.
 This process is the same for both approaches.
 
-# Installing modules
+# Installing Modules
 
 Once you have decided on what mixture of your own modules and "official" modules for lgui you want to
 run, you can clone them into the `modules/` folder. Modules developed by CESNET organization are
@@ -37,20 +37,20 @@ finishes without any message, huzzah! If it report any errors, try to resolve th
 > within lgui project, merges all dependencies into `package.json`, `.angular-cli.json` and `requirements.txt`
 > and generates a file that tells Angular to include the frontend sources into main app.
 
-# Installing internal dependencies
+# Installing Internal Dependencies
 
 Once you successfully set up bootstrapped modules, you have to install internal dependencies. This step has
 to be performed each time you update your modules both by adding a new one or updating existing one.
 You can only install internal dependencies once you've installed the [main ones](https://github.com/CESNET/liberouter-gui/wiki/Dependencies).
 
-## Frontend dependencies
+## Frontend Dependencies
 
 Go to `frontend/`. Run this command:
 ```sh
 npm install
 ```
 
-## Backend dependencies
+## Backend Dependencies
 
 Go to `backend/`. At this point, you can setup virtual environment for python packages you're going
 to install. If you don't want to, just skip the following step:
@@ -66,9 +66,9 @@ pip3 install -r requirements.txt
 
 If you're using virtualenv run `deactivate` to exit it now.
 
-# Deploying the system itself
+# Deploying System Itself
 
-## Development version
+## Development Version
 
 Follow this guide if you're creating a new module, otherwise use the production deployment. For the next
 steps, `screen` utility may come in handy as you're be running two (three) separate processes and want
@@ -101,7 +101,7 @@ If both backend and frontend started properly, open your browser on your_ip:4200
 will detect first time startup and throw you to the setup page, where you'll create the admin account and
 then to gui itself.
 
-## Production version
+## Production Version
 
 Apart from running the database, production version behaves quite differently. Instead of having
 frontend dynamically recompiled each time you'll edit a source code, production version compiles all
