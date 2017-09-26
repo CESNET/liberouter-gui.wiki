@@ -13,7 +13,7 @@
 This guide will walk you through the process of creating a new module for the Liberouter GUI (lgui)
 system. It will show you basics of setting up both frontend user part as well as backend server part
 that provides our system with data. Even though we will do all of our work within `modules/` directly,
-you should create a new git repository which you'll clone to the modules folder.
+you should create a new git repository which you will clone to the modules folder afterwards.
 
 This guide is not intended to give details on [module configuration](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) or [lgui deployment](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI). Also make
 sure you meet the [requiremens](https://github.com/CESNET/liberouter-gui/wiki/Dependencies) for the lgui, couple of those tools are used early in the development.
@@ -22,8 +22,8 @@ sure you meet the [requiremens](https://github.com/CESNET/liberouter-gui/wiki/De
 
 ## Angular2 Code
 
-Whole lgui system uses Angular2 for frontend part and Python with Flash for the backend part. To ease
-the development as much as possible, we'll generate a couple of extra files that are needed to use
+Whole lgui system uses Angular2 for frontend part and Python with Flash for the backend part. To ease 
+the development as much as possible, we'll generate a couple of extra files that are needed to use 
 angular console.
 
 First navigate to `modules/` and run following command:
@@ -31,9 +31,9 @@ First navigate to `modules/` and run following command:
 ng new example --minimal --skip-commit --skip-git
 ```
 
-This will create a new folder called `example` that will be properly set up as an Angular2 app. This
+This will create a new folder called `example` that will be properly set up as an Angular2 app. This 
 is necessary to use the ng console to automatically generate some files. You might want to exclude
-`--skip-commit --skip-git` parameters when you'll making a full blown module, I am using them only
+`--skip-commit --skip-git` parameters when you will making a full-blown module, I am using them only 
 for the sake of this guide.
 
 The first thing we must do is to edit `example/.angular-cli.json`. Locate two lines that say:
@@ -41,15 +41,15 @@ The first thing we must do is to edit `example/.angular-cli.json`. Locate two li
 "inlineStyle": true,
 "inlineTemplate": true
 ```
-and change both values to `false`. This will force ng console to generate separate files for HTML
-templates and CSS(scss) styles. More on how `.angular-cli.json` and `package.json` can be used is
+and change both values to `false`. This will force ng console to generate separate files for HTML 
+templates and CSS(scss) styles. More on how `.angular-cli.json` and `package.json` can be used is 
 detailed in [module configuration](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) guide.
 
 ## Frontend Core
 
-When you'll navigate to `example/src/app`, you'll find two Typecript files. You would use this in
-your normal Angular app, but in lgui, things are a little bit more complicated. Create a folder
-called `example` once again. All frontend related source codes will be placed **inside** of that folder.
+When you'll navigate to `example/src/app`, you'll find two Typecript files. You would use this in 
+your normal Angular app, but in lgui, things are a little bit more complicated. Create a folder 
+called `example` once again. All frontend related source codes will be placed **inside** that folder.
 
 Lgui has two major dependencies important for you. Bootstrap4 and ng-bootstrap. Lgui also
 creates links and buttons to your modules (once it is [registered](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI)). You only need to provide it
@@ -101,7 +101,7 @@ guide, our module is called `example`. Entry point of our app is thus called `Ex
 line in the file). But we also need to register route for our module by which it will be integrated
 into lgui. This route is set to `example` (http://localhost:4200/example) and entry **component** for
 that route is called `ExampleComponent`. We will create that component in the moment. Just make sure
-you always following the angular naming conventions.
+you always follow the angular naming conventions.
 
 > **Angular naming conventions:** for class names, use camel toe notation with first letter in uppercase (ex.: MyGreatModule). If you name a file after your class, always use lowercase and separate words with dashes (ex.: my-great-module).
 
@@ -114,11 +114,11 @@ This command creates a three files - `example.component.html`, `example.componen
 that file is updated to link this new component. The `--flat` parameter forces creation in the same
 directory. Omit this parameter for any future components you'll make as they would be subordinates to the ExampleComponent (unless you are experienced enough to know what you are doing).
 
-At this point we could stop, create module config file, bootstrap it and run the app. But for the sake of the completness, we will now focus on the backend part of the module and on the frontend<->backend communication.
+At this point we could stop, create module config file, bootstrap it and run the app. But for the sake of the completeness, we will now focus on the backend part of the module and on the frontend<->backend communication.
 
 ## Backend Core
 
-Return back to root of our module (`modules/example/`). Create a new folder. Call it whatever you like, I prefer to call it simply `backend` as it will be root for all python backend codes.
+Return to root of our module (`modules/example/`). Create a new folder. Call it whatever you like, I prefer to call it simply `backend` as it will be root for all python backend codes.
 
 > Lgui backend uses Python+Flask for all the network related stuff. If you don't know how Flask works, google some tutorials, but here comes super simple explanation:
 >
@@ -164,9 +164,9 @@ This is all for backend that is required by this guide. As a last step we have t
 
 ## Services 101
 
-Javascript users are probably familiar with AJAX requests. Services in Angular2 are moreless an updated version of that concept. Plus, with lgui in play, all the user related stuff is done in background, disconnected from you so you don't have to worry about such things.
+Javascript users are probably familiar with AJAX requests. Services in Angular2 are moreless an updated version of that concept. Plus, with lgui in play, all the user related stuff is done in the background, disconnected from you so you don't have to worry about such things.
 
-Return back to `src/app/example` and create new file `example.service.ts` and put following code in:
+Return to `src/app/example` and create new file `example.service.ts` and put following code in:
 ```ts
 import { Injectable } from '@angular/core';
 import { Http, Headers, RequestOptions, Response, URLSearchParams  } from '@angular/http';
@@ -197,7 +197,7 @@ export class ExampleService {
 ```
 
 The important bits are two functions requesting two routes registered by `__init__.py`. But this file
-does nothing on itself. It has to imported into a component and used there. Open `example.component.ts` and make following edits:
+does nothing on itself. It has to be imported into a component and used there. Open `example.component.ts` and make following edits:
 ```ts
 import { Component, OnInit } from '@angular/core';
 
@@ -271,4 +271,4 @@ And as a last thing to do, we should edit the template html file to display the 
 
 # Summary
 
-With this, your module almost ready to be deployed! But there is still one more thing. You have to make it's configuration file. So go ahead and read [this guide](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) on the subject.
+With this, your module almost ready to be deployed! But there is still one more thing. You have to make its configuration file. So go ahead and read [this guide](https://github.com/CESNET/liberouter-gui/wiki/Configuring-a-module) on the subject.
