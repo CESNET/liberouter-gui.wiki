@@ -74,7 +74,7 @@ Follow this guide if you're creating a new module, otherwise use the production 
 steps, `screen` utility may come in handy as you will be running two (three) separate processes and want
 to see their outputs.
 
-First off, start whatever database daemon you fancy and lgui is supporting. As you might now need
+First off, start whatever database server you fancy and lgui is supporting. As you might now need
 output from this one, you can run it as a service.
 
 ### Backend
