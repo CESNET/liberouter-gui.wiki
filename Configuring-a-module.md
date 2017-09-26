@@ -101,4 +101,4 @@ package2==version
 # Summary
 
 Now you have fully configured module and you know where to put your dependencies. Now you should read
-the guide about [deployment]() so you can really develop, test and enjoy your app!
+the guide about [deployment](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI) so you can really develop, test and enjoy your app!
