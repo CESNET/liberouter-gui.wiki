@@ -145,7 +145,7 @@ LogLevel info
 
 Don't forget to set up proper paths within that configuration. Also make sure that this path is open
 for reading for the apache user. In case of any errors, check `/tmp/log.txt` file for more info the
-matter.
+matter. **Selinux** is known to cause a lot of headaches.
 
 ### Frontend
 
@@ -156,5 +156,5 @@ ng build --prod --bh="/lgui/" --aot=false
 
 After a succeful compilation, the should be now directory `frontend/dist`. Copy all of its contents to `/var/www/html/lgui`. Please note that `--bh` parameter determines path to root of the gui from root of the we server. Apache has its root at `/var/www/html` and thus path to root og ui is `/lgui/`. Do not omit the final slash!
 
-Make sure that within `lgui/assets` there is a `config.json`. At this point your web browser should
+Make sure that within `lgui/assets` there is a `config.json`. Restart httpd and at this point your web browser should
  be able to load and display login screen of gui at `http://localhost/lgui/`.
