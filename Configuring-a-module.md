@@ -12,7 +12,7 @@ unrelated to other modules or lgui itself. To manage installation of such system
 bootstrap script which registers all modules within lgui and also merges all of their dependencies.
 
 This guide will teach you how to write the module configuration required by the bootstrap script.
-If you already have one and want to deploy whole system, see guide about [deployment](). Also, this
+If you already have one and want to deploy whole system, see guide about [deployment](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI). Also, this
 guide follows the [previous guide](https://github.com/CESNET/liberouter-gui/wiki/Creating-a-new-module) about module creation and uses paths and names mentioned there.
 
 # Core Configuration
