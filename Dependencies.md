@@ -11,7 +11,6 @@ You can use one of the following databases for working with lgui:
 You will need the latest versions of following tools:
 * nodejs
 * npm
-* angular-cli
 
 # Backend
 * Python2 or Python3.4+
