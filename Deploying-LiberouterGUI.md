@@ -157,11 +157,12 @@ for reading for the apache user. In case of any errors, check `/tmp/log.txt` fil
 matter. **Selinux** is known to cause a lot of headaches.
 
 ### Frontend
-
 For the sake of the guide, we'll be serving frontend from `/var/www/html/lgui`. In `frontend/`, instead of ng serve execute this command:
 ```sh
 ng build --prod --bh="/lgui/" --aot=false
 ```
+
+For more info about `ng build` command consult [official documentation](https://github.com/angular/angular-cli/wiki/build).
 
 After a succeful compilation, there should be now directory `frontend/dist`. Copy all of its contents to `/var/www/html/lgui`. Please note that `--bh` parameter determines path to root of the gui from root of the web server. Apache has its root at `/var/www/html` and thus path to root og ui is `/lgui/`. Do not omit the final slash!
 
