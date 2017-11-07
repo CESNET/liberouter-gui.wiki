@@ -11,11 +11,19 @@
 
 # Introduction
 
-There are two ways how to run lgui:
-1. Development version - Frontend reloads every time you edit and save a file. Backend runs a program. Loading times are a bit longer, but there's basically none extra configuration needed to start the system.
-2. Production version - Frontend has to be compiled into `index.html` and minified `.js` files. Backend is executed via wsgi. Loading times for the end user are shorter, but there's quite a lot of steps to start the system.
+There are two ways how to run Liberouter GUI:
+1. **Development**
+  * Frontend is run in development mode which slows the whole page down (longer loading times).
+  * Frontend is able to report errors with line numbers and more precise errors.
+  * Frontend reloads every time you change a file in `frontend/` folder.
+  * Backend runs in debug mode (Flask's debug mode) with extensive reporting of errors and events.
+  * Requests from frontend are proxied via Angular CLI to standalone-running backend (using Flask server).
+2. **Production**
+  * Frontend code is compiled into static minified .js files, index.html, CSS and assets.
+  * You must specify `base-href` if the frontend is run outside root folder of webserver.
+  * Backend should be run via WSGI and proxied according to frontend configuration.
 
-This guide details both approaches, but the first step is bootstrapping modules you want to have in lgui.
+This guide details both approaches, but the first step is bootstrapping modules you want to have in Liberouter GUI.
 This process is the same for both approaches.
 
 # Installing Modules
