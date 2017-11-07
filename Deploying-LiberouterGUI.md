@@ -89,6 +89,7 @@ python3 backend
 ### Frontend
 
 Go to `frontend/` and run following command:
+> In order to use `ng` command you need to install angular-cli globally. This can be done via this command: `npm i @angular/cli -g`.
 ```sh
 ng serve --host <your_ip> --proxy proxy.json
 ```
