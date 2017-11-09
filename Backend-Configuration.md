@@ -18,16 +18,16 @@ Liberouter API provides several options to change before running the API. The av
   * `users` (default: users) users table/collection name
   * `configuration` (default: configuration) configuration table/collection name
 * **MongoDB** (`[mongodb]`)
-  * `server`
-  * `port`
-  * `database`
-  * `user`
-  * `password`
+  * `server` (default: localhost) address of MongoDB server
+  * `port` (default: 27017) port of MongoDB server
+  * `database` (default: liberouter) database name
+  * `user` username for secured access
+  * `password` password for secured access
 * SQLite (`[sqlite]`)
-  * `file`
+  * `file` path to file where to store database
 * SSL (`[ssl]`)
-  * `key`
-  * `certificate`
+  * `key` path to keyfile
+  * `certificate` path to certificate file
 
 # Backend Module Configuration
 
