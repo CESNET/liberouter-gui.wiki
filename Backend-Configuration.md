@@ -41,6 +41,8 @@ key=value
 key=value ; use semicolon for comments
 ```
 
+> Liberouter API provides you with _ConfigParser_ instance. If you need advanced features see [official documentation](https://docs.python.org/3/library/configparser.html)
+
 # API Support
 
 Let's say you have a `config.ini` placed in the same folder as your `__init__.py`. You need to do following things in your `__init__.py`:
