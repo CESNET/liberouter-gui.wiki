@@ -13,6 +13,22 @@ Liberouter API provides several options to change before running the API. The av
   * `cors` (default: false) enable Cross-Origin Resource Sharing
   * `session_timeout` (default: 900) how long a session will be valid in seconds
   * `session_max_per_user` (default: 10) limit number of sessions created by a single unique user
+* **Database** (`[database]`)
+  * `provider` (default: sqlite, values : sqlite|mongodb) choose DB provider
+  * `users` (default: users) users table/collection name
+  * `configuration` (default: configuration) configuration table/collection name
+* **MongoDB** (`[mongodb]`)
+  * `server`
+  * `port`
+  * `database`
+  * `user`
+  * `password`
+* SQLite (`[sqlite]`)
+  * `file`
+* SSL (`[ssl]`)
+  * `key`
+  * `certificate`
+
 # Backend Module Configuration
 
 Your backend scripts can use `*.ini` files and Liberouter GUI provides you with API to do it. `*.ini` files look like this:
