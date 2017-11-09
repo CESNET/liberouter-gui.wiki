@@ -11,6 +11,8 @@
 
 # Introduction
 
+> _Make sure you meet the [dependency requirements](https://github.com/CESNET/liberouter-gui/wiki/Dependencies) before deploying anything._
+
 There are two ways how to run Liberouter GUI:
 1. **Development**
   * Frontend is run in development mode which slows the whole page down (longer loading times).
