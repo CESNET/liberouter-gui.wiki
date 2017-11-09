@@ -1,6 +1,6 @@
 Liberouter GUI is a modular system which provides environment for many CESNET related GUIs (but you can also use it for your own). These GUIs are installed as modules for Liberouter GUI that handles user authentication and lots of other low-level actions such as user and session management, configuration handling and user roles.
 
-**Before you start tinkering with the lgui, be sure to read and meet the [Dependency requirements](https://github.com/CESNET/liberouter-gui/wiki/Dependencies).**
+**Before you start tinkering with the Liberouter GUI, be sure to read and meet the [dependency requirements](https://github.com/CESNET/liberouter-gui/wiki/Dependencies).**
 
 ## Guides
 
