@@ -1,6 +1,7 @@
 # Liberouter API Configuration
-Liberouter API provides several options to change before running the API. The available options with description are:
+Liberouter API provides several options to change before running the API. Default configuration can be found in `config-default.ini`. If you want to change any of the values provided below create your own .ini file and pass it to the backend using `--config` argument.
 
+The available options with description are:
 * **API** (`[api]`)
   * `debug` (default: false) enable debug mode for Flask and Liberouter API
   * `host` (default: localhost) specify on which host to run (if you want to bind to public interface use `0.0.0.0`
@@ -23,9 +24,9 @@ Liberouter API provides several options to change before running the API. The av
   * `database` (default: liberouter) database name
   * `user` username for secured access
   * `password` password for secured access
-* SQLite (`[sqlite]`)
+* **SQLite** (`[sqlite]`)
   * `file` path to file where to store database
-* SSL (`[ssl]`)
+* **SSL** (`[ssl]`)
   * `key` path to keyfile
   * `certificate` path to certificate file
 
