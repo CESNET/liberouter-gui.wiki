@@ -1,10 +1,6 @@
-# Welcome to LiberouterGUI wiki!
+Liberouter GUI is a modular system which provides environment for many CESNET related GUIs (but you can also use it for your own). These GUIs are installed as modules for Liberouter GUI that handles user authentication and lots of other low-level actions such as user and session management, configuration handling and user roles.
 
-LiberouterGUI is a modular system which provides environment for many CESNET related GUIs (but you can also use it for your own ends). These GUIs are installed as modules with lgui being the wrapper that handles user authentication and lots of other low-level stuff.
-
-> **NOTE:** There are currently two versions of the GUI. The stable, old one is in devel/master branches and guides for this version are marked as deprecated. Updated guides are available for new version of the gui residing in the branch move-modules which introduces true modular system.
-
-Before you start tinkering with the lgui, be sure to read and meet the [Dependency requirements](https://github.com/CESNET/liberouter-gui/wiki/Dependencies).
+**Before you start tinkering with the lgui, be sure to read and meet the [Dependency requirements](https://github.com/CESNET/liberouter-gui/wiki/Dependencies).**
 
 ## Guides
 
