@@ -1,7 +1,9 @@
 # Liberouter API Configuration
 Liberouter API provides several options to change before running the API. Default configuration can be found in `config-default.ini`.
 
-> _**If you want to change any of the values provided below create your own .ini file and pass it to the backend using `--config` argument.**_
+> _**If you want to change any of the values provided below create your own .ini file and pass it to the backend using `--config` argument or place valid config.ini file in `backend/ folder`.**_
+
+The biggest priority has the config passed by the argument, then the `backend/config.ini` and finally the `config-default.ini`.
 
 The available options with description are:
 * **API** (`[api]`)
