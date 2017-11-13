@@ -13,7 +13,7 @@ If you are a developer, you will be primarily interested in the guides about cre
 ## API Documentation
 * [Authorization and roles](https://github.com/CESNET/liberouter-gui/wiki/API---Authorization)
 * [API Configuration](https://github.com/CESNET/liberouter-gui/wiki/Backend-Configuration)
-* [Exceptions](https://github.com/CESNET/liberouter-gui/wiki/API---Exceptions)
+* [Error Reporting (Exceptions)](https://github.com/CESNET/liberouter-gui/wiki/API-Exceptions)
 
 ## Deprecated
 
