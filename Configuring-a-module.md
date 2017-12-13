@@ -26,7 +26,8 @@ register that module. This requires to have some mandatory data present in the `
         "file": "example.module.ts",
         "class": "ExampleModule",
         "frontend": "src/app/example",
-        "backend": "backend"
+        "backend": "backend",
+        "name" : "example"
     }
 }
 ```
