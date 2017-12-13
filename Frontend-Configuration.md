@@ -10,3 +10,6 @@ Currently the config.json supports following items:
   * `host` - hostname of the API which should be the same as hostname of frontend, otherwise CORS must be enabled
   * `port` - port of the API should be the same as port of frontend, otherwise CORS must be enabled
   * `proto`- protocol of the API (default: same as frontend)
+* `assets` - assets folder config
+  * `input` - input folder of assets
+  * `output` - output folder for frontend assets
