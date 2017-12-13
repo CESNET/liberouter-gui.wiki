@@ -15,6 +15,9 @@ If you are a developer, you will be primarily interested in the guides about cre
 * [API Configuration](https://github.com/CESNET/liberouter-gui/wiki/Backend-Configuration)
 * [Error Reporting (Exceptions)](https://github.com/CESNET/liberouter-gui/wiki/API-Exceptions)
 
+## Frontend Configuration
+* [Configuration file](https://github.com/CESNET/liberouter-gui/wiki/Frontend-Configuration)
+
 ## Deprecated
 
 These guides are obsolete and will be removed once the move-modules is merged into devel/master branches.
