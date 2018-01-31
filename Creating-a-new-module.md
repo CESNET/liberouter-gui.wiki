@@ -127,8 +127,8 @@ Return to root of our module (`modules/example/`). Create a new folder. Call it 
 We will create two core files for the backend part - `__init__.py` which contains route registration and `base.py` which contains all methods that can be executed by visiting the routes.
 Starting with `__init__.py`, it should look like this:
 ```py
-from liberouterapi import app
-from ..module import Module
+from liberouterapi import app, modules
+from module import Module
 
 # Register a blueprint
 module_bp = Module('example', __name__, url_prefix = '/example', no_version=True)
