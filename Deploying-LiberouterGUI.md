@@ -65,7 +65,7 @@ npm install
 Go to `backend/`. At this point, you can set up virtual environment for python3 and the packages you're going
 to install. If you don't want to, just skip the following step:
 ```sh
-virtualenv venv -p python3
+virtualenv venv --system-site-packages -p python3
 source venv/bin/activate
 ```
 
