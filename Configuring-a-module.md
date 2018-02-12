@@ -98,6 +98,9 @@ with list of packages:
 package1==version
 package2==version
 ```
+# App Configuration
+
+You might have noticed a `app.config.json` in the `modules` folder. It allows you replace native LGUI assets with custom ones. But in our example module, we don't have any assets and thus we don't need to link any. Because of that, edit `app.config.json` and completely remove the "assets" key and its value.
 
 # Summary
 
