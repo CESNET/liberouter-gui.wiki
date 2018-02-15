@@ -45,7 +45,7 @@ With this configuration file you can already register you module and deploy it. 
 some specific dependencies, how you can add those? It's simple. Edit the file:
 ```json
 {
-    "deps": {
+    "dependencies": {
     },
     "module": {
         "file": "example.module.ts",
