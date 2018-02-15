@@ -51,7 +51,8 @@ some specific dependencies, how you can add those? It's simple. Edit the file:
         "file": "example.module.ts",
         "class": "ExampleModule",
         "frontend": "src/app/example",
-        "backend": "backend"
+        "backend": "backend",
+        "name": "example"
     }
 }
 ```
