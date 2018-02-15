@@ -34,7 +34,7 @@ register that module. This requires to have some mandatory data present in the `
 
 I hope this is pretty much self explanatory. `file` is name of the module.ts file. `class` is name
 of the module class, `frontend` is path to root of frontend source codes and `backend` is path to
-root of backend source codes.
+root of backend source codes. `name` actually refers to `path` value defined in the `Routes` object in the `example.module.ts`. These two **must** match, otherwise your module will be hidden by the lgui.
 
 > *NOTE:* You might not have any backend scripts (yet) and only need the frontend capabilities. 'backend'
 > is optional so you don't have to add it and register backend scripts right away.
