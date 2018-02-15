@@ -105,6 +105,8 @@ you always follow the angular naming conventions.
 
 > **Angular naming conventions:** for class names, use camel toe notation with first letter in uppercase (ex.: MyGreatModule). If you name a file after your class, always use lowercase and separate words with dashes (ex.: my-great-module).
 
+> **WARNING: ** Please note the `path` key in the `Routes` object. Its value is not random. It has to be the same string as the name of your module in the `modules` folder. If my module is named *SecurityCloudGUIv2*, then the path has to be of value "SecurityCloudGUIv2". If you forget about that, your module will be hidden by the GUI.
+
 Now we'll generate the codes for `ExampleComponent` with command (make sure you are in `src/app/example`:
 ```sh
 ng g component example --flat
