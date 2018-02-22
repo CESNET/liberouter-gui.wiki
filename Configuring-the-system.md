@@ -26,6 +26,10 @@ The configuration file actually used by the GUI is located in `frontend/src/asse
 
 There are mandatory keys that in the `app.config.json`. Logo should be a path to the image, relative to `src` directory or a directory where you store assets. Name is any string.
 
+## Authorization
+
+By default, users are authorized by their `login` and `password`. However, it is not necessary in some environments where the user is always trusted (e.g. because of the access allowed only from private or specific networks). For these cases, variable `authorization` with the `false` value can be defined in `app.config.json`.
+
 ## Assets
 
 This allows you to include your own asset locations to the mix. These locations will be symlinked to `frontend/src/assets`. This key is optional.
