@@ -103,6 +103,10 @@ Go to `frontend/` and run following command:
 ```sh
 ng serve --proxy-config proxy.json
 ```
+If you are using older versions of LiberouterGUI, before migrating to Angular 6, you should start development server with:
+```sh
+ng serve --proxy proxy.json --preserve-symlinks
+```
 
 If you need advanced features of Angular CLI and the `serve` command you can consult the [official documentation](https://github.com/angular/angular-cli/wiki/serve).
 
