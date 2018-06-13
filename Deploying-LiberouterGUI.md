@@ -101,7 +101,7 @@ python3 backend
 Go to `frontend/` and run following command:
 > In order to use `ng` command you need to install angular-cli globally. This can be done via this command: `npm install @angular/cli -g`.
 ```sh
-ng serve --preserve-symlinks --proxy proxy.json
+ng serve --proxy-config proxy.json
 ```
 
 If you need advanced features of Angular CLI and the `serve` command you can consult the [official documentation](https://github.com/angular/angular-cli/wiki/serve).
@@ -158,7 +158,7 @@ matter. **SELinux** is known to cause a lot of headaches.
 ### 3.2.2 Frontend
 For the sake of the guide, we'll be serving frontend from `/var/www/html/lgui`. In `frontend/`, instead of ng serve execute this command:
 ```sh
-ng build --preserve-symlinks --prod --bh="/lgui/" --aot=false
+ng build --prod --bh="/lgui/" --aot=false
 ```
 
 For more info about `ng build` command consult [official documentation](https://github.com/angular/angular-cli/wiki/build).
