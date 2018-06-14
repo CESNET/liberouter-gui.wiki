@@ -162,8 +162,10 @@ matter. **SELinux** is known to cause a lot of headaches.
 ### 3.2.2 Frontend
 For the sake of the guide, we'll be serving frontend from `/var/www/html/lgui`. In `frontend/`, instead of ng serve execute this command:
 ```sh
-ng build --prod --bh="/lgui/" --aot=false
+ng build --prod --base-href="/lgui/" --aot=false --build-optimizer=false
 ```
+>Note
+>For older versions of Liberouter GUI, before migrating to Angular 6, use `ng build --prod --bh="/lgui/" --aot=false --preserve-symlinks`
 
 For more info about `ng build` command consult [official documentation](https://github.com/angular/angular-cli/wiki/build).
 
