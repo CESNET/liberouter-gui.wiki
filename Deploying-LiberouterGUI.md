@@ -165,7 +165,7 @@ ng build --prod --base-href="/lgui/" --aot=false --build-optimizer=false
 
 For more info about `ng build` command consult [official documentation](https://github.com/angular/angular-cli/wiki/build).
 
-After a successful compilation, there should be now directory `frontend/dist`. Copy all of its contents to `/var/www/html/lgui`. Please note that `--bh` parameter determines path to root of the gui from root of the web server. Apache has its root at `/var/www/html` and thus path to root og ui is `/lgui/`. Do not omit the final slash!
+After a successful compilation, there should be now directory `frontend/dist`. Copy all of its contents to `/var/www/html/lgui`. Please note that `--base-href` (`--bh` in older versions) parameter determines path to root of the gui from root of the web server. Apache has its root at `/var/www/html` and thus path to root og ui is `/lgui/`. Do not omit the final slash!
 
 Make sure that within `lgui/assets` there is a `config.json`. Restart httpd and at this point your web browser should
  be able to load and display login screen of Liberouter GUI at `http://localhost/lgui/`.
