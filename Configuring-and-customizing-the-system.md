@@ -51,6 +51,8 @@ Currently, these colors can be changed:
 * `colorLinkHover` - Color of links on hover.
 * `colorHeadnig` - Color of heading elements (`h1`-`h4`, `h5` and `h6` are in `colorText`)
 
+You can also checkout our [premade themes](https://github.com/CESNET/liberouter-gui/wiki/Themes).
+
 Please note that some modules might not use these colors and set their own styles instead.
 
 ## API
