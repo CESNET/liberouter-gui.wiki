@@ -1,8 +1,10 @@
 # Themes
+Themes provide a simple way for you to configure appearance of Liberouter GUI. Themes may work in release 1.0.0, but theme system was reworked in 1.1.0. For the best user experience, use themes in the newest releases of Liberouter GUI, as older versions may not support all theme features.
+
+Please note, that not all modules support themes and they may look bad in some cases. Most official modules should support themes.
+
 ## Installation
 Copy colorTheme from this page and replace it in your own module config or in `modules/app.config.json`, then stop the angular development server (`ng`) and run `bootstrap.py`. Then you can start the angular server again and you should see your theme applied.
-
- Please note, that not all modules support themes and they may look bad in some cases. Most official modules should support themes.
 
 ## Themes
 ### Liberouter
