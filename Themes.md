@@ -74,7 +74,7 @@ Dark theme with red accents.
   }
 ```
 ### Dracula
-Dark theme perfect for working at night
+Dark theme perfect for working at night.
 ```js
   "colorTheme": {
     "colorMain": "#2c3e50",
