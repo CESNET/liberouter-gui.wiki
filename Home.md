@@ -17,7 +17,7 @@ If you are a developer, you will be primarily interested in the guides about cre
 * [Error Reporting (Exceptions)](https://github.com/CESNET/liberouter-gui/wiki/API-Exceptions)
 
 ## Frontend Configuration
-* [Configuration file](https://github.com/CESNET/liberouter-gui/wiki/Frontend-Configuration)
+*See [Configuring and customizing the system](https://github.com/CESNET/liberouter-gui/wiki/Configuring-and-customizing-the-system).
 
 ## Bootstrapping
 Before running any part of Liberouter GUI you must bootstrap the app running `python3 bootstrap.py` as mentioned in [Deploying whole system](https://github.com/CESNET/liberouter-gui/wiki/Deploying-LiberouterGUI). A module is identified by `*config.json` file in any folder inside `modules` with specified structure as described in [Creating a module](https://github.com/CESNET/liberouter-gui/wiki/Creating-a-new-module).
