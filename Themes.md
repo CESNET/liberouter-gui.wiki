@@ -75,7 +75,7 @@ Dark theme with red accents.
     "colorLink": "#0068a2",
     "colorLinkHover": "#00a1e3",
     "colorHeading": "#fff"
-  }
+  },
 ```
 ### Dracula
 Dark theme perfect for working at night.
