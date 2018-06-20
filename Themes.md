@@ -1,6 +1,8 @@
 # Themes
 Themes provide a simple way for you to configure appearance of Liberouter GUI. Themes may work in release 1.0.0, but the theme system was reworked in 1.1.0. For the best user experience use themes in the newest releases of Liberouter GUI, as older versions may not support all theme features.
 
+Themes can currently only change colors of the GUI. If you want to change more features, you can edit scss files.
+
 Please note, that not all modules support themes and they may look bad in some cases. Most official modules should support themes.
 
 ## Installation
