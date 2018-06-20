@@ -94,3 +94,21 @@ Dark theme perfect for working at night.
     "colorHeading": "#fff"
   },
 ```
+
+### Midnight blue
+Dark and blue theme
+```js
+  "colorTheme": {
+    "colorMain": "#222f3e",
+    "colorHighlight": "#34495e",
+    "colorSelected": "#2d3e4f",
+    "colorSelected2": "#6a89cc",
+    "colorBackground": "#2d3436",
+    "colorItemBackground": "#3c6382",
+    "colorText": "#fff",
+    "colorTextInverse": "#fff",
+    "colorLink": "#6a89cc",
+    "colorLinkHover": "#4a69bd",
+    "colorHeading": "#fff"
+  },
+```
