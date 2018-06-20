@@ -48,6 +48,7 @@ Currently, these colors can be changed:
 * `colorLink` - Color of links
 * `colorLinkHover` - Color of links on hover
 * `colorHeadnig` - Color of heading elements (`h1`-`h4`, `h5` and `h6` are in `colorText`)
+
 Please note that some modules might not use these colors and set their own styles instead.
 
 ## API
