@@ -44,6 +44,7 @@ Currently, these colors can be changed:
 * `colorSelected` - Used on clickable elements, when a mouse button is pressed on them.
 * `colorSelected2` - Used as an alternative color on mouse button press, when two different colors are needed.
 * `colorBackground` - Background color of the whole system.
+* `colorItemBackground` - Background color of elements like login forms, cards etc.
 * `colorText` - Color of most text elements
 * `colorTextInverse` - Color of text elements, that are on darker backgrounds.
 * `colorLink` - Color of links.
