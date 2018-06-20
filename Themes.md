@@ -1,0 +1,75 @@
+# Themes
+## Installation
+Copy colorTheme from this page and replace it in your own module config or in `modules/app.config.json`, then stop the angular development server (`ng`) and run `bootstrap.py`. Then you can start the angular server again and you should see your theme applied.
+
+ Please note, that not all modules support themes and they may look bad in some cases. Most official modules should support themes.
+
+## Themes
+### Liberouter
+Default Liberouter GUI theme in case you need to go back.
+```js
+  "colorTheme": {
+    "colorMain": "#008545",
+    "colorHighlight": "#016d39",
+    "colorSelected": "#00a354",
+    "colorSelected2": "#00b55d",
+    "colorBackground": "#fafafa",
+    "colorItemBackground": "#fff",
+    "colorText": "#231f20",
+    "colorTextInverse": "#fff",
+    "colorLink": "#0068a2",
+    "colorLinkHover": "#00a1e3",
+    "colorHeading": "#555"
+},
+```
+### Cesnet
+Blue theme inspired by cesnet logo colors.
+```js
+  "colorTheme": {
+    "colorMain": "#0068a2",
+    "colorHighlight": "#00a1e3",
+    "colorSelected": "#0077ba",
+    "colorSelected2": "#0284ce",
+    "colorBackground": "#fafafa",
+    "colorItemBackground": "#fff",
+    "colorText": "#231f20",
+    "colorTextInverse": "#fff",
+    "colorLink": "#0068a2",
+    "colorLinkHover": "#00a1e3",
+    "colorHeading": "#555"
+  },
+```
+### Amethyst
+Purple and grey theme.
+```js
+"colorTheme": {
+    "colorMain": "#8e44ad",
+    "colorHighlight": "#9b59b6",
+    "colorSelected": "#9b59b6",
+    "colorSelected2": "#9b59b6",
+    "colorBackground": "#bdc3c7",
+    "colorItemBackground": "#ecf0f1",
+    "colorText": "#231f20",
+    "colorTextInverse": "#fff",
+    "colorLink": "#0068a2",
+    "colorLinkHover": "#00a1e3",
+    "colorHeading": "#000"
+  },
+```
+### Red moon
+Dark theme with red accents.
+```js
+"colorTheme": {
+    "colorMain": "#c0392b",
+    "colorHighlight": "#e74c3c",
+    "colorSelected": "#d35400",
+    "colorSelected2": "#e67e22",
+    "colorBackground": "#2c3e50",
+    "colorItemBackground": "#34495e",
+    "colorText": "#fff",
+    "colorTextInverse": "#fff",
+    "colorLink": "#0068a2",
+    "colorLinkHover": "#00a1e3",
+    "colorHeading": "#fff"
+  }
+```
