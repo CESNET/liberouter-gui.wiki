@@ -6,7 +6,7 @@ Themes can currently only change colors, name and logo of the GUI. If you want t
 Please note, that not all modules support themes and they may look bad in some cases, especially with dark themes. Most official modules should support themes.
 
 ## Installation
-Copy colorTheme from this page and replace it in your own module config or in `modules/app.config.json`, then stop the angular development server (`ng`) and run `bootstrap.py`. Then you can start the angular server again and you should see your theme applied.
+Copy colorTheme from this page and replace it in your own module config or in `modules/app.config.json`, then run `bootstrap.py`. If your angular development server (`ng`) was running, restart it to apply changes. After it loads again, you should see your theme applied.
 
 ## Themes
 ### Liberouter
