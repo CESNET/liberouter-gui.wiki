@@ -37,6 +37,7 @@ This allows you to include your own asset locations to the mix. These locations 
 ## Color Theme
 
 Allows you to define your own color palette for the GUI. It is a optional key. Inspect default `app.config.json` for a hint of what can be changed. Values should be strings representing a hex number coded as #EXAMPLE. You can use these colors in your SCSS files using variables with the same name as in the config file, eg. `$colorMain` would give you the color set in config as `colorMain` You have to use `@import "colors"` in your SCSS file if you want to use these variables. Symlink to `_colors.scss` is created in your module during bootstraping.
+
 Currently, these colors can be changed:
 * `colorMain` - Main color of the whole system. Used as menu background color, color of buttons, login form background and other parts of system. You can see this color on most pages.
 * `colorHighlight` - Used mostly as color, when user is hovering over an element, that can be clicked on, eg. buttons, links and menu items.
