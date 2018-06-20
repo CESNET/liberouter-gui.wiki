@@ -73,3 +73,20 @@ Dark theme with red accents.
     "colorHeading": "#fff"
   }
 ```
+### Dracula
+Dark theme perfect for working at night
+```js
+  "colorTheme": {
+    "colorMain": "#2c3e50",
+    "colorHighlight": "#34495e",
+    "colorSelected": "#3a5066",
+    "colorSelected2": "#40576d",
+    "colorBackground": "#2d3436",
+    "colorItemBackground": "#636e72",
+    "colorText": "#fff",
+    "colorTextInverse": "#fff",
+    "colorLink": "#0068a2",
+    "colorLinkHover": "#00a1e3",
+    "colorHeading": "#fff"
+  },
+```
