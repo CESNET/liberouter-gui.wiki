@@ -46,8 +46,8 @@ Currently, these colors can be changed:
 * `colorBackground` - Background color of the whole system.
 * `colorText` - Color of most text elements
 * `colorTextInverse` - Color of text elements, that are on darker backgrounds.
-* `colorLink` - Color of links
-* `colorLinkHover` - Color of links on hover
+* `colorLink` - Color of links.
+* `colorLinkHover` - Color of links on hover.
 * `colorHeadnig` - Color of heading elements (`h1`-`h4`, `h5` and `h6` are in `colorText`)
 
 Please note that some modules might not use these colors and set their own styles instead.
