@@ -1,4 +1,4 @@
-# Configuring the system
+# Configuring and custmizing the system
 
 # Table of Contents
 
