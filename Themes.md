@@ -8,7 +8,7 @@ Please note, that not all modules support themes and they may look bad in some c
 ## Installation
 Copy colorTheme from this page and replace it in your own module config or in `modules/app.config.json`, then run `bootstrap.py`. If your angular development server (`ng`) was running, restart it to apply changes. After it loads again, you should see your theme applied.
 
-## Themes
+## Light themes
 ### Liberouter
 Default Liberouter GUI theme in case you need to go back.
 ```js
@@ -60,6 +60,7 @@ Purple and grey theme.
     "colorHeading": "#000"
   },
 ```
+## Dark themes
 ### Red moon
 Dark theme with red accents.
 ```js
