@@ -120,7 +120,9 @@ Dark and blue theme
   },
 ```
 ## Experimental themes
-Use these themes with caution, they might not work in all browsers.
+Use these themes with caution, they might not work in all browsers. Features in experimental themes may change over time, we recommend using them only for testing.
+
+These themes were only tested in the latest versions of Liberouter GUI from the 'devel' branch.
 
 
 ### Gradients
