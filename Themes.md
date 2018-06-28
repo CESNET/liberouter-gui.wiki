@@ -113,3 +113,29 @@ Dark and blue theme
     "colorHeading": "#fff"
   },
 ```
+## Experimental themes
+Use these themes with caution, they might not work in all browsers.
+
+
+### Gradients
+Theme using gradients on most elements. Please note, that we currently do not support fallback options for background, using gradients this way may result in the GUI being unusable in some browsers.
+
+When using gradients, you should use property `background`, not `background-color` in your module's scss files. Gradients will not work as a text color.
+
+This feature is a work in progress. If you want to try out gradients, please use liberouter GUI from the 'devel' branch.
+
+```
+  "colorTheme": {
+    "colorMain": "linear-gradient(135deg, #0f2027, #203a43, #2c5364)",
+    "colorHighlight": "linear-gradient(135deg, #141e30, #243b55)",
+    "colorSelected": "linear-gradient(135deg, #2c3e50, #4ca1af)",
+    "colorSelected2": "#00b55d",
+    "colorBackground": "linear-gradient(135deg, #009fff, #ec2f4b)",
+    "colorItemBackground": "rgba(255,255,255,0.9)",
+    "colorText": "#231f20",
+    "colorTextInverse": "#fff",
+    "colorLink": "#0068a2",
+    "colorLinkHover": "#00a1e3",
+    "colorHeading": "rgba(0,0,0,0.5)"
+  },
+```
