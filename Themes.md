@@ -67,6 +67,23 @@ Purple and grey theme.
   },
 ```
 ## Dark themes
+### Dark mode
+Beautiful dark mode perfect for OLED displays
+```js
+  "colorTheme": {
+    "colorMain": "#008545",
+    "colorHighlight": "#00723b",
+    "colorSelected": "#00a354",
+    "colorSelected2": "#00b55d",
+    "colorBackground": "#000",
+    "colorItemBackground": "#222",
+    "colorText": "#fff",
+    "colorTextInverse": "#fff",
+    "colorLink": "#ff975d",
+    "colorLinkHover": "#ffb186",
+    "colorHeading": "#fff"
+  },
+```
 ### Red moon
 Dark theme with red accents.
 ```js
